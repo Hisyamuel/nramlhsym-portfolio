@@ -152,6 +152,17 @@ h2 {
     border: 2px solid var(--accent-yellow);
     overflow: hidden;
     flex-shrink: 0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.logo-icon:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 4px 4px 0px var(--accent-yellow);
+}
+
+.logo-icon:active {
+    transform: translate(0, 0);
+    box-shadow: none;
 }
 
 .logo-icon img {
@@ -350,6 +361,11 @@ body.dark-mode .hero-image img:hover {
     box-shadow: 4px 4px 0px var(--border-strong);
 }
 
+.social-list a:active {
+    transform: translate(0, 0);
+    box-shadow: none;
+}
+
 /* ABOUT & SLIDER — 2-COLUMN EDITORIAL SPLIT */
 #section-about-me {
     display: grid;
@@ -536,6 +552,11 @@ body.dark-mode .slider-frame {
 .card:hover {
     transform: translate(-4px, -4px);
     box-shadow: 10px 10px 0px var(--accent-yellow);
+}
+
+.card:active {
+    transform: translate(0, 0);
+    box-shadow: none;
 }
 
 /* EDUCATION */
