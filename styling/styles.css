@@ -685,6 +685,7 @@ body.dark-mode .skill-pill:hover span {
     position: static;
     width: 100%;
     padding: 26px;
+    padding-bottom: 12px;
     background: var(--primary-navy);
     transform: none;
     flex: 1;
@@ -714,6 +715,19 @@ body.dark-mode .skill-pill:hover span {
     color: var(--text-white);
     font-size: 0.95rem;
     line-height: 1.6;
+}
+
+.project-links {
+    padding: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-around;
+    gap: 12px;
+    color: var(--text-white);
+}
+
+.project-links a:hover {
+    color: var(--accent-yellow);
 }
 
 /* EXPERIENCES — SWISS TABULAR INDEX */
